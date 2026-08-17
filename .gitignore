@@ -1,0 +1,49 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+.python-version
+.venv/
+venv/
+env/
+
+# --- Tools / IDEs ---
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# --- Local config / secrets ---
+.env
+*.env
+.env.local
+.env.*.local
+
+# --- Logs / caches ---
+*.log
+*.tmp
+*.bak
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# --- Project-specific artifacts ---
+# Local downloads and edits
+downloaded/
+edited/
+to-delete/
+PDFs/
+download_index.json
+redirect_map.xlsx
+
+# Build / coverage (if any)
+build/
+dist/
+htmlcov/
+.coverage
+coverage.xml
